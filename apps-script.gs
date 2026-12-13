@@ -8,7 +8,7 @@
 //   1) preenche as colunas de resposta na linha dela, na aba de convidados;
 //   2) guarda uma cópia completa da resposta na aba "Respostas" (histórico).
 
-const ABA_CONVIDADOS = 'Airbnb';
+const ABA_CONVIDADOS = 'Convidados';
 const ABA_RESPOSTAS = 'Respostas';
 const COLUNAS_RESPOSTA = ['Vai?', 'Qtd. acompanhantes', 'Quem vem junto', 'Alimentação', 'Restrição alimentar', 'Música', 'Recado', 'Respondido em'];
 
