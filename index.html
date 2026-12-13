@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 anos do Douglas — confirme sua presença</title>
+<meta name="claude:search" content="Página de confirmação de presença (RSVP) para um churrasco de aniversário de 30 anos. O convidado vê data, horário, local e avisos e preenche um formulário curto dizendo se vai, acompanhantes, comida e música. Visual minimalista em off-white com listras verde e grená e um pequeno forte em pixel art.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#F3F0EA; --ink:#161616; --muted:#4A4744; --soft:#6A6661; --line:#C9C4BC; --grena:#7A1631; --verde:#00613C; }
+  * { box-sizing: border-box; }
+  html, body { min-height:100%; }
+  body { position:relative; min-height:100vh; margin:0; background:var(--bg); color:var(--ink); font-family:'Inter Tight', Inter, system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 48px 24px 120px; position: relative; min-height: 100vh; }
+  .top { display:flex; justify-content:space-between; font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-size: 160px; line-height:.82; font-weight:200; letter-spacing:-.06em; margin: 40px 0 12px; }
+  .nome { font-size: 34px; letter-spacing:-.02em; margin:0; }
+  .frase { font-size:18px; font-weight:300; color:var(--muted); margin: 8px 0 32px; }
+  dl { margin:0 0 36px; border-top:2px solid var(--ink); }
+  dl div { display:grid; grid-template-columns: 96px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); }
+  dt { font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--soft); padding-top:4px; }
+  dd { margin:0; font-size:18px; }
+  form { display:flex; flex-direction:column; gap:20px; }
+  fieldset { border:0; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+  legend, label.t { font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--soft); margin-bottom:8px; }
+  input[type=text], textarea { width:100%; font:inherit; font-size:17px; padding:12px 14px; border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:0; }
+  input[type=text]:focus, textarea:focus { outline:2px solid var(--verde); outline-offset:1px; }
+  .opts { display:flex; gap:10px; flex-wrap:wrap; }
+  .opts label { flex:1 1 140px; display:flex; align-items:center; gap:10px; min-height:48px; padding:0 14px; border:1px solid var(--line); background:#fff; font-size:16px; cursor:pointer; }
+  .opts input { accent-color: var(--grena); width:18px; height:18px; flex-shrink:0; }
+  button { min-height:52px; font:inherit; font-size:16px; letter-spacing:.12em; text-transform:uppercase; background:var(--ink); color:var(--bg); border:0; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  .hidden { display:none !important; }
+  .prazo { font-size:16px; margin:0 0 20px; }
+  .nota { margin:0 0 16px; padding:14px 16px; background:#fff; border-left:0; border-top:3px solid var(--verde); font-size:16px; line-height:1.45; color:var(--ink); }
+  .opts.qtd { display:grid; grid-template-columns: minmax(0,1.4fr) repeat(3, minmax(0,1fr)); gap:6px; }
+  .opts label.mini { padding:0 8px; gap:6px; white-space:nowrap; }
+  .msg { font-size:20px; line-height:1.4; padding:24px 0; border-top:2px solid var(--ink); }
+  .erro { color: var(--grena); font-size:15px; }
+  .forte { position:absolute; right:8px; bottom:22px; width:44px; height:auto; }
+  .listras { position:absolute; left:0; right:0; bottom:0; }
+  .listras div { height:10px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span>Você está convidado</span><span>17.01.27</span></div>
+  <h1>30</h1>
+  <p class="nome">Douglas Marendaz</p>
+  <p class="frase">30 anos só na maciota.</p>
+  <dl>
+    <div><dt>Data</dt><dd>Domingo, 17 de janeiro de 2027</dd></div>
+    <div><dt>Horário</dt><dd>A partir das 11h30<br><span style="color:var(--muted);font-weight:300">A festa vai até as 22h. O after vai do coração de vocês.</span></dd></div>
+    <div><dt>Local</dt><dd>Casa Insanta<br><span style="color:var(--muted);font-weight:300">Ladeira do Castro, 165 · Santa Teresa, Rio de Janeiro</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Ladeira%20do%20Castro%2C%20165%2C%20Santa%20Teresa%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener" style="color:var(--verde);font-size:15px">Abrir no mapa</a><br><a href="https://insanta.com.br/casa-insanta/" target="_blank" rel="noopener" style="color:var(--verde);font-size:15px">Veja sobre o local</a><br><span style="color:var(--muted);font-weight:300;font-size:15px">A casa só tem 2 vagas, então prefira Uber ou táxi.</span></dd></div>
+    <div><dt>Bebidas</dt><dd>O churrasco é por minha conta.<br><span style="color:var(--muted);font-weight:300">Traga a bebida que quiser.</span></dd></div>
+  </dl>
+
+  <p class="prazo">Confirme sua presença até <strong>20 de dezembro</strong>.</p>
+  <form id="rsvp" novalidate>
+    <div>
+      <label class="t" for="nome">Seu nome</label>
+      <input type="text" id="nome" name="nome" autocomplete="name" required>
+    </div>
+    <fieldset>
+      <legend>Você vai?</legend>
+      <div class="opts">
+        <label><input type="radio" name="vai" value="Sim" required> Vou sim!</label>
+        <label><input type="radio" name="vai" value="Não"> Não vou conseguir</label>
+      </div>
+    </fieldset>
+    <div id="blocoAcomp" class="hidden">
+      <fieldset>
+        <legend>Vai levar acompanhante?</legend>
+        <div class="opts">
+          <label><input type="radio" name="acompanhante" value="Sim"> Sim</label>
+          <label><input type="radio" name="acompanhante" value="Não"> Não</label>
+        </div>
+      </fieldset>
+      <div id="blocoNomeAcomp" class="hidden" style="margin-top:16px">
+        <label class="t" for="nomeAcompanhante">Nome do acompanhante</label>
+        <input type="text" id="nomeAcompanhante" name="nomeAcompanhante">
+      </div>
+    </div>
+    <div id="blocoFamilia" class="hidden">
+      <p class="nota">Sabemos que aí em casa tem gente pequena, e a criançada é mais que bem-vinda! Conta pra gente quantas pessoas vêm com você.</p>
+      <fieldset>
+        <legend>Quantas pessoas vêm com você?</legend>
+        <div class="opts qtd">
+          <label class="mini"><input type="radio" name="qtd" value="0"> Só eu</label>
+          <label class="mini"><input type="radio" name="qtd" value="1"> +1</label>
+          <label class="mini"><input type="radio" name="qtd" value="2"> +2</label>
+          <label class="mini"><input type="radio" name="qtd" value="3"> +3</label>
+        </div>
+      </fieldset>
+      <div id="blocoNomesFamilia" class="hidden" style="margin-top:16px">
+        <label class="t" for="nomesFamilia">Quem vem com você? (nome e, se for criança, a idade)</label>
+        <input type="text" id="nomesFamilia" name="nomesFamilia" placeholder="Ex.: Ana, Pedro (6 anos)">
+      </div>
+    </div>
+    <div id="blocoExtras">
+      <fieldset>
+        <legend>Sobre a comida</legend>
+        <div class="opts">
+          <label><input type="radio" name="alimentacao" value="Como de tudo"> Como de tudo</label>
+          <label><input type="radio" name="alimentacao" value="Vegetariano"> Vegetariano</label>
+          <label><input type="radio" name="alimentacao" value="Vegano"> Vegano</label>
+          <label><input type="radio" name="alimentacao" value="Outra restrição"> Outra restrição</label>
+        </div>
+      </fieldset>
+      <div id="blocoRestricao" class="hidden" style="margin-top:16px">
+        <label class="t" for="restricao">Qual restrição?</label>
+        <input type="text" id="restricao" name="restricao" placeholder="Ex.: sem glúten, alergia a camarão">
+      </div>
+    </div>
+    <div id="blocoMusica">
+      <label class="t" for="musica">Uma música que não pode faltar</label>
+      <input type="text" id="musica" name="musica" placeholder="Música e artista">
+    </div>
+    <div>
+      <label class="t" for="recado">Quer deixar um recado para o Douglas?</label>
+      <textarea id="recado" name="recado" rows="3"></textarea>
+    </div>
+    <p id="erro" class="erro hidden" role="alert"></p>
+    <button type="submit" id="enviar">Confirmar</button>
+  </form>
+  <div id="ok" class="msg hidden" role="status"></div>
+</main>
+<svg width="144" height="78" viewBox="0 0 240 130" shape-rendering="crispEdges" role="img" aria-label="Forte São Mateus, Cabo Frio, em pixel art" class="forte"><rect x="160" y="0" width="25" height="5" fill="#B5533C"></rect><rect x="70" y="5" width="85" height="5" fill="#B5533C"></rect><rect x="155" y="5" width="5" height="5" fill="#8E3B2A"></rect><rect x="160" y="5" width="30" height="5" fill="#B5533C"></rect><rect x="190" y="5" width="5" height="5" fill="#8E3B2A"></rect><rect x="60" y="10" width="5" height="5" fill="#8E3B2A"></rect><rect x="65" y="10" width="95" height="5" fill="#B5533C"></rect><rect x="160" y="10" width="20" height="5" fill="#FFFFFF"></rect><rect x="180" y="10" width="10" height="5" fill="#D8D2C8"></rect><rect x="65" y="15" width="115" height="5" fill="#FFFFFF"></rect><rect x="180" y="15" width="10" height="5" fill="#D8D2C8"></rect><rect x="65" y="20" width="85" height="5" fill="#FFFFFF"></rect><rect x="150" y="20" width="10" height="5" fill="#D8D2C8"></rect><rect x="160" y="20" width="20" height="5" fill="#FFFFFF"></rect><rect x="180" y="20" width="10" height="5" fill="#D8D2C8"></rect><rect x="65" y="25" width="15" height="5" fill="#FFFFFF"></rect><rect x="80" y="25" width="10" height="5" fill="#3F6B2B"></rect><rect x="90" y="25" width="45" height="5" fill="#FFFFFF"></rect><rect x="135" y="25" width="10" height="5" fill="#3F6B2B"></rect><rect x="145" y="25" width="5" height="5" fill="#FFFFFF"></rect><rect x="150" y="25" width="10" height="5" fill="#D8D2C8"></rect><rect x="160" y="25" width="20" height="5" fill="#FFFFFF"></rect><rect x="180" y="25" width="10" height="5" fill="#D8D2C8"></rect><rect x="195" y="25" width="10" height="5" fill="#3F6B2B"></rect><rect x="45" y="30" width="10" height="5" fill="#D8D2C8"></rect><rect x="55" y="30" width="5" height="5" fill="#3F6B2B"></rect><rect x="60" y="30" width="5" height="5" fill="#D8D2C8"></rect><rect x="65" y="30" width="10" height="5" fill="#FFFFFF"></rect><rect x="75" y="30" width="20" height="5" fill="#3F6B2B"></rect><rect x="95" y="30" width="15" height="5" fill="#FFFFFF"></rect><rect x="110" y="30" width="5" height="5" fill="#3F6B2B"></rect><rect x="115" y="30" width="15" height="5" fill="#FFFFFF"></rect><rect x="130" y="30" width="20" height="5" fill="#3F6B2B"></rect><rect x="150" y="30" width="10" height="5" fill="#D8D2C8"></rect><rect x="160" y="30" width="10" height="5" fill="#FFFFFF"></rect><rect x="170" y="30" width="5" height="5" fill="#3F6B2B"></rect><rect x="175" y="30" width="5" height="5" fill="#FFFFFF"></rect><rect x="180" y="30" width="10" height="5" fill="#D8D2C8"></rect><rect x="190" y="30" width="20" height="5" fill="#3F6B2B"></rect><rect x="45" y="35" width="5" height="5" fill="#FFFFFF"></rect><rect x="50" y="35" width="15" height="5" fill="#3F6B2B"></rect><rect x="65" y="35" width="10" height="5" fill="#FFFFFF"></rect><rect x="75" y="35" width="20" height="5" fill="#3F6B2B"></rect><rect x="95" y="35" width="10" height="5" fill="#FFFFFF"></rect><rect x="105" y="35" width="15" height="5" fill="#3F6B2B"></rect><rect x="120" y="35" width="10" height="5" fill="#FFFFFF"></rect><rect x="130" y="35" width="20" height="5" fill="#3F6B2B"></rect><rect x="150" y="35" width="10" height="5" fill="#D8D2C8"></rect><rect x="160" y="35" width="5" height="5" fill="#FFFFFF"></rect><rect x="165" y="35" width="15" height="5" fill="#3F6B2B"></rect><rect x="180" y="35" width="10" height="5" fill="#D8D2C8"></rect><rect x="190" y="35" width="20" height="5" fill="#3F6B2B"></rect><rect x="30" y="40" width="10" height="5" fill="#3F6B2B"></rect><rect x="45" y="40" width="5" height="5" fill="#FFFFFF"></rect><rect x="50" y="40" width="15" height="5" fill="#3F6B2B"></rect><rect x="65" y="40" width="10" height="5" fill="#FFFFFF"></rect><rect x="75" y="40" width="20" height="5" fill="#3F6B2B"></rect><rect x="95" y="40" width="10" height="5" fill="#FFFFFF"></rect><rect x="105" y="40" width="15" height="5" fill="#3F6B2B"></rect><rect x="120" y="40" width="10" height="5" fill="#FFFFFF"></rect><rect x="130" y="40" width="20" height="5" fill="#3F6B2B"></rect><rect x="150" y="40" width="10" height="5" fill="#D8D2C8"></rect><rect x="160" y="40" width="5" height="5" fill="#FFFFFF"></rect><rect x="165" y="40" width="15" height="5" fill="#3F6B2B"></rect><rect x="180" y="40" width="10" height="5" fill="#D8D2C8"></rect><rect x="190" y="40" width="20" height="5" fill="#3F6B2B"></rect><rect x="25" y="45" width="20" height="5" fill="#3F6B2B"></rect><rect x="45" y="45" width="5" height="5" fill="#FFFFFF"></rect><rect x="50" y="45" width="15" height="5" fill="#3F6B2B"></rect><rect x="65" y="45" width="10" height="5" fill="#6B9B4B"></rect><rect x="75" y="45" width="20" height="5" fill="#3F6B2B"></rect><rect x="95" y="45" width="10" height="5" fill="#6B9B4B"></rect><rect x="105" y="45" width="15" height="5" fill="#3F6B2B"></rect><rect x="120" y="45" width="10" height="5" fill="#6B9B4B"></rect><rect x="130" y="45" width="20" height="5" fill="#3F6B2B"></rect><rect x="150" y="45" width="15" height="5" fill="#6B9B4B"></rect><rect x="165" y="45" width="15" height="5" fill="#3F6B2B"></rect><rect x="180" y="45" width="10" height="5" fill="#6B9B4B"></rect><rect x="190" y="45" width="20" height="5" fill="#3F6B2B"></rect><rect x="210" y="45" width="5" height="5" fill="#C9CCCB"></rect><rect x="40" y="50" width="165" height="5" fill="#6B9B4B"></rect><rect x="205" y="50" width="20" height="5" fill="#C9CCCB"></rect><rect x="30" y="55" width="180" height="5" fill="#6B9B4B"></rect><rect x="210" y="55" width="25" height="5" fill="#C9CCCB"></rect><rect x="20" y="60" width="10" height="5" fill="#6B9B4B"></rect><rect x="30" y="60" width="10" height="5" fill="#3F6B2B"></rect><rect x="40" y="60" width="45" height="5" fill="#6B9B4B"></rect><rect x="85" y="60" width="10" height="5" fill="#3F6B2B"></rect><rect x="95" y="60" width="50" height="5" fill="#6B9B4B"></rect><rect x="145" y="60" width="10" height="5" fill="#3F6B2B"></rect><rect x="155" y="60" width="60" height="5" fill="#6B9B4B"></rect><rect x="215" y="60" width="25" height="5" fill="#C9CCCB"></rect><rect x="15" y="65" width="40" height="5" fill="#6B9B4B"></rect><rect x="55" y="65" width="10" height="5" fill="#3F6B2B"></rect><rect x="65" y="65" width="110" height="5" fill="#6B9B4B"></rect><rect x="175" y="65" width="10" height="5" fill="#3F6B2B"></rect><rect x="185" y="65" width="35" height="5" fill="#6B9B4B"></rect><rect x="220" y="65" width="20" height="5" fill="#C9CCCB"></rect><rect x="10" y="70" width="110" height="5" fill="#6B9B4B"></rect><rect x="120" y="70" width="10" height="5" fill="#3F6B2B"></rect><rect x="130" y="70" width="75" height="5" fill="#6B9B4B"></rect><rect x="205" y="70" width="10" height="5" fill="#3F6B2B"></rect><rect x="215" y="70" width="10" height="5" fill="#6B9B4B"></rect><rect x="225" y="70" width="15" height="5" fill="#C9CCCB"></rect><rect x="5" y="75" width="35" height="5" fill="#6B9B4B"></rect><rect x="40" y="75" width="10" height="5" fill="#3F6B2B"></rect><rect x="50" y="75" width="140" height="5" fill="#6B9B4B"></rect><rect x="190" y="75" width="35" height="5" fill="#8A857F"></rect><rect x="225" y="75" width="5" height="5" fill="#6B9B4B"></rect><rect x="230" y="75" width="10" height="5" fill="#C9CCCB"></rect><rect x="0" y="80" width="25" height="5" fill="#8A857F"></rect><rect x="25" y="80" width="75" height="5" fill="#6B9B4B"></rect><rect x="100" y="80" width="10" height="5" fill="#3F6B2B"></rect><rect x="110" y="80" width="50" height="5" fill="#6B9B4B"></rect><rect x="160" y="80" width="10" height="5" fill="#3F6B2B"></rect><rect x="170" y="80" width="20" height="5" fill="#6B9B4B"></rect><rect x="190" y="80" width="50" height="5" fill="#8A857F"></rect><rect x="0" y="85" width="25" height="5" fill="#8A857F"></rect><rect x="25" y="85" width="35" height="5" fill="#6B9B4B"></rect><rect x="60" y="85" width="25" height="5" fill="#8A857F"></rect><rect x="85" y="85" width="40" height="5" fill="#6B9B4B"></rect><rect x="125" y="85" width="25" height="5" fill="#8A857F"></rect><rect x="150" y="85" width="40" height="5" fill="#6B9B4B"></rect><rect x="190" y="85" width="10" height="5" fill="#8A857F"></rect><rect x="200" y="85" width="10" height="5" fill="#5F5A55"></rect><rect x="210" y="85" width="30" height="5" fill="#8A857F"></rect><rect x="0" y="90" width="230" height="5" fill="#8A857F"></rect><rect x="230" y="90" width="10" height="5" fill="#5F5A55"></rect><rect x="0" y="95" width="10" height="5" fill="#8A857F"></rect><rect x="10" y="95" width="10" height="5" fill="#5F5A55"></rect><rect x="20" y="95" width="80" height="5" fill="#8A857F"></rect><rect x="100" y="95" width="10" height="5" fill="#5F5A55"></rect><rect x="110" y="95" width="25" height="5" fill="#8A857F"></rect><rect x="135" y="95" width="10" height="5" fill="#5F5A55"></rect><rect x="145" y="95" width="95" height="5" fill="#8A857F"></rect><rect x="0" y="100" width="40" height="5" fill="#8A857F"></rect><rect x="40" y="100" width="10" height="5" fill="#5F5A55"></rect><rect x="50" y="100" width="20" height="5" fill="#8A857F"></rect><rect x="70" y="100" width="10" height="5" fill="#5F5A55"></rect><rect x="80" y="100" width="85" height="5" fill="#8A857F"></rect><rect x="165" y="100" width="10" height="5" fill="#5F5A55"></rect><rect x="175" y="100" width="35" height="5" fill="#8A857F"></rect><rect x="210" y="100" width="10" height="5" fill="#5F5A55"></rect><rect x="220" y="100" width="20" height="5" fill="#8A857F"></rect><rect x="0" y="105" width="240" height="5" fill="#1F8077"></rect><rect x="0" y="110" width="240" height="5" fill="#2FB3A6"></rect><rect x="0" y="115" width="15" height="5" fill="#2FB3A6"></rect><rect x="15" y="115" width="25" height="5" fill="#E8F7F4"></rect><rect x="40" y="115" width="90" height="5" fill="#2FB3A6"></rect><rect x="130" y="115" width="25" height="5" fill="#E8F7F4"></rect><rect x="155" y="115" width="65" height="5" fill="#2FB3A6"></rect><rect x="220" y="115" width="20" height="5" fill="#E8F7F4"></rect><rect x="0" y="120" width="70" height="5" fill="#2FB3A6"></rect><rect x="70" y="120" width="30" height="5" fill="#E8F7F4"></rect><rect x="100" y="120" width="140" height="5" fill="#2FB3A6"></rect><rect x="0" y="125" width="40" height="5" fill="#2FB3A6"></rect><rect x="40" y="125" width="20" height="5" fill="#E8F7F4"></rect><rect x="60" y="125" width="120" height="5" fill="#2FB3A6"></rect><rect x="180" y="125" width="30" height="5" fill="#E8F7F4"></rect><rect x="210" y="125" width="30" height="5" fill="#2FB3A6"></rect></svg>
+<div class="listras" aria-hidden="true"><div style="background:var(--verde)"></div><div style="background:var(--grena)"></div></div>
+
+<script>
+  // Cole aqui a URL do Apps Script publicado (termina em /exec).
+  const ENDPOINT = "COLE_AQUI_A_URL_DO_APPS_SCRIPT";
+
+  const p = new URLSearchParams(location.search);
+  const tp = p.get("t") || location.hash.slice(1);
+  const tipo = tp === "a" ? "Com acompanhante" : tp === "p" ? "Personalizado" : "Individual";
+  const form = document.getElementById("rsvp");
+  const $ = (id) => document.getElementById(id);
+  if (p.get("n")) $("nome").value = p.get("n");
+  if (tipo === "Com acompanhante") $("blocoAcomp").classList.remove("hidden");
+  if (tipo === "Personalizado") $("blocoFamilia").classList.remove("hidden");
+
+  form.addEventListener("change", () => {
+    const vai = form.vai.value === "Sim";
+    $("blocoAcomp").classList.toggle("hidden", !(tipo === "Com acompanhante" && vai));
+    $("blocoNomeAcomp").classList.toggle("hidden", !(vai && form.acompanhante && form.acompanhante.value === "Sim"));
+    $("blocoFamilia").classList.toggle("hidden", !(tipo === "Personalizado" && vai));
+    $("blocoNomesFamilia").classList.toggle("hidden", !(vai && Number(form.qtd.value) > 0));
+    $("blocoExtras").classList.toggle("hidden", !vai);
+    $("blocoMusica").classList.toggle("hidden", !vai);
+    $("blocoRestricao").classList.toggle("hidden", !(vai && form.alimentacao.value === "Outra restrição"));
+  });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const erro = $("erro");
+    erro.classList.add("hidden");
+    if (!$("nome").value.trim() || !form.vai.value) {
+      erro.textContent = "Preencha seu nome e diga se vai.";
+      erro.classList.remove("hidden");
+      return;
+    }
+    if (tipo === "Personalizado" && form.vai.value === "Sim" && !form.qtd.value) {
+      erro.textContent = "Conta pra gente quantas pessoas vêm com você.";
+      erro.classList.remove("hidden");
+      return;
+    }
+    const dados = new URLSearchParams({
+      id: p.get("n") || "",
+      tipo,
+      nome: $("nome").value.trim(),
+      vai: form.vai.value,
+      acompanhante: form.acompanhante.value || "",
+      nomeAcompanhante: $("nomeAcompanhante").value.trim(),
+      qtdAcompanhantes: form.vai.value === "Sim" ? (tipo === "Personalizado" ? (form.qtd.value || "0") : (form.acompanhante.value === "Sim" ? "1" : "0")) : "0",
+      nomesFamilia: $("nomesFamilia").value.trim(),
+      alimentacao: form.vai.value === "Sim" ? (form.alimentacao.value || "") : "",
+      restricao: $("restricao").value.trim(),
+      musica: form.vai.value === "Sim" ? $("musica").value.trim() : "",
+      recado: $("recado").value.trim()
+    });
+    if (ENDPOINT.startsWith("COLE_AQUI")) {
+      erro.textContent = "Prévia: o envio ainda não está ligado à planilha.";
+      erro.classList.remove("hidden");
+      return;
+    }
+    $("enviar").disabled = true;
+    try {
+      await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: dados });
+      form.classList.add("hidden");
+      $("ok").textContent = form.vai.value === "Sim"
+        ? "Presença confirmada! Te espero dia 17 na Casa Insanta."
+        : "Obrigado por avisar! Vou sentir sua falta.";
+      $("ok").classList.remove("hidden");
+    } catch (err) {
+      erro.textContent = "Não consegui enviar. Tente de novo em instantes.";
+      erro.classList.remove("hidden");
+      $("enviar").disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
